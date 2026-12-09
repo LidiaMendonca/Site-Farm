@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17130f">
+  <meta name="description" content="Conheça a Farm Restaurante e Pizzaria.">
+  <title>A Farm | Farm Restaurante e Pizzaria</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Farm — página inicial"><img src="assets/logo2.png" alt="Farm Restaurante e Pizzaria"></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="sobre.html" aria-current="page">A Farm</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="reservas.html">Reservas</a>
+        <a href="contato.html">Contato</a>
+        <a class="nav-cta" href="https://api.whatsapp.com/message/VOESUR5AZSDGH1?autoload=1&amp;app_absent=0&amp;utm_source=ig" target="_blank" rel="noopener noreferrer">Fale pelo WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Destaques da Farm">
+      <img class="hero-image" src="assets/Banner_1.jpg" alt="Ambiente iluminado da Farm Restaurante" fetchpriority="high">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container"><div class="hero-content">
+        <h1><span class="hero-title-main">Bons momentos</span><span class="hero-title-subtitle">começam à mesa.</span></h1>
+        <p class="hero-description">Um convite para reunir quem você gosta e aproveitar uma boa refeição. Conheça a Farm e fale com a nossa equipe.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="cardapio.html">Conheça o cardápio</a>
+          <a class="button button-secondary" href="contato.html">Entre em contato</a>
+        </div>
+      </div></div>
+      <button class="hero-arrow hero-arrow-prev" type="button" aria-label="Banner anterior">‹</button>
+      <button class="hero-arrow hero-arrow-next" type="button" aria-label="Próximo banner">›</button>
+      <div class="hero-indicators" aria-label="Selecionar banner">
+        <button class="hero-indicator is-active" type="button" data-slide="0" aria-label="Mostrar banner 1"></button>
+        <button class="hero-indicator" type="button" data-slide="1" aria-label="Mostrar banner 2"></button>
+        <button class="hero-indicator" type="button" data-slide="2" aria-label="Mostrar banner 3"></button>
+        <button class="hero-indicator" type="button" data-slide="3" aria-label="Mostrar banner 4"></button>
+        <button class="hero-indicator" type="button" data-slide="4" aria-label="Mostrar banner 5"></button>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container about-grid">
+        <div class="about-photo"><img src="assets/farm-fachada2.png" alt="Fachada iluminada da Farm Restaurante e Pizzaria" loading="lazy"></div>
+        <div class="about-copy">
+          <p class="eyebrow">Um lugar para estar junto</p>
+          <h2>Bem-vindo à Farm</h2>
+          <p>A Farm Restaurante e Pizzaria é um espaço para aproveitar a companhia, celebrar ocasiões especiais e compartilhar uma boa refeição.</p>
+          <p>Quer saber mais, consultar opções ou falar com a equipe? Estamos no WhatsApp e nas redes sociais.</p>
+          <a class="button button-primary" href="contato.html">Fale com a Farm</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>© <span id="current-year"></span> Farm Restaurante e Pizzaria</p></div></footer>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17130f">
+  <meta name="description" content="Informações para reservar uma mesa na Farm Restaurante e Pizzaria.">
+  <title>Reservas | Farm Restaurante e Pizzaria</title>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Farm — página inicial"><img src="assets/logo2.png" alt="Farm Restaurante e Pizzaria"></a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="sobre.html">A Farm</a>
+        <a href="cardapio.html">Cardápio</a>
+        <a href="reservas.html" aria-current="page">Reservas</a>
+        <a href="contato.html">Contato</a>
+        <a class="nav-cta" href="https://api.whatsapp.com/message/VOESUR5AZSDGH1?autoload=1&amp;app_absent=0&amp;utm_source=ig" target="_blank" rel="noopener noreferrer">Fale pelo WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Destaques da Farm">
+      <img class="hero-image" src="assets/Banner_1.jpg" alt="Ambiente iluminado da Farm Restaurante" fetchpriority="high">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container"><div class="hero-content">
+        <h1><span class="hero-title-main">Bons momentos</span><span class="hero-title-subtitle">começam à mesa.</span></h1>
+        <p class="hero-description">Um convite para reunir quem você gosta e aproveitar uma boa refeição. Conheça a Farm e fale com a nossa equipe.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="cardapio.html">Conheça o cardápio</a>
+          <a class="button button-secondary" href="contato.html">Entre em contato</a>
+        </div>
+      </div></div>
+      <button class="hero-arrow hero-arrow-prev" type="button" aria-label="Banner anterior">‹</button>
+      <button class="hero-arrow hero-arrow-next" type="button" aria-label="Próximo banner">›</button>
+      <div class="hero-indicators" aria-label="Selecionar banner">
+        <button class="hero-indicator is-active" type="button" data-slide="0" aria-label="Mostrar banner 1"></button>
+        <button class="hero-indicator" type="button" data-slide="1" aria-label="Mostrar banner 2"></button>
+        <button class="hero-indicator" type="button" data-slide="2" aria-label="Mostrar banner 3"></button>
+        <button class="hero-indicator" type="button" data-slide="3" aria-label="Mostrar banner 4"></button>
+        <button class="hero-indicator" type="button" data-slide="4" aria-label="Mostrar banner 5"></button>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="page-heading">
+          <p class="eyebrow">Planeje sua visita</p>
+          <h1>Informações sobre reservas</h1>
+          <p>Abra cada tópico para consultar os detalhes. Os horários e prazos abaixo são exemplos editáveis.</p>
+        </div>
+
+        <p class="reservation-notice">
+          <strong>Importante:</strong> sua reserva só fica confirmada depois que
+          nossa equipe enviar a confirmação pelo WhatsApp.
+        </p>
+
+        <div class="reservation-list">
+          <details class="reservation-item">
+            <summary>Como faço uma reserva?</summary>
+            <div class="reservation-content">
+              <p>Envie pelo WhatsApp seu nome, telefone, data, horário desejado e quantidade de pessoas. Aguarde a confirmação da equipe antes de vir à pizzaria.</p>
+            </div>
+          </details>
+
+          <details class="reservation-item">
+            <summary>Com quanta antecedência devo reservar?</summary>
+            <div class="reservation-content">
+              <div class="reservation-table-wrap">
+                <table class="reservation-table">
+                  <thead><tr><th>Tipo de reserva</th><th>Antecedência sugerida</th></tr></thead>
+                  <tbody>
+                    <tr><td>Casal ou até 4 pessoas</td><td>Preferencialmente 24 horas</td></tr>
+                    <tr><td>Grupo de 5 a 9 pessoas</td><td>Pelo menos 24 horas</td></tr>
+                    <tr><td>Grupo de 10 pessoas ou mais</td><td>Pelo menos 48 horas</td></tr>
+                    <tr><td>Feriados e datas especiais</td><td>Pelo menos 7 dias</td></tr>
+                  </tbody>
+                </table>
+              </div>
+              <p>Pedidos para o mesmo dia poderão ser avaliados até as 12h, conforme disponibilidade.</p>
+            </div>
+          </details>
+
+          <details class="reservation-item">
+            <summary>Quais são os horários de reserva?</summary>
+            <div class="reservation-content">
+              <p>Horários fictícios para você ajustar ao funcionamento real:</p>
+              <ul>
+                <li>Terça a quinta: entre 18h e 21h;</li>
+                <li>Sexta e sábado: entre 18h e 22h;</li>
+                <li>Domingo: entre 18h e 21h;</li>
+                <li>Segunda-feira: fechado.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="reservation-item">
+            <summary>Reservas para grupos e comemorações</summary>
+            <div class="reservation-content">
+              <p>Informe uma pessoa responsável e a quantidade estimada de convidados. Para facilitar a organização, confirme o número final com pelo menos 24 horas de antecedência.</p>
+              <ul>
+                <li>Alterações dependem da disponibilidade;</li>
+                <li>Grupos grandes podem combinar menu ou atendimento previamente;</li>
+                <li>Consulte a equipe sobre bolo, decoração e necessidades especiais.</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="reservation-item">
+            <summary>Hóspedes de hotéis e transporte</summary>
+            <div class="reservation-content">
+              <p>O transporte depende da disponibilidade de veículo, motorista, horário, região atendida e capacidade. A solicitação do transporte é separada da reserva da mesa.</p>
+              <ul>
+                <li>Solicite preferencialmente com 24 horas de antecedência;</li>
+                <li>Pedidos para o mesmo dia poderão ser avaliados até as 12h;</li>
+                <li>Informe hotel, endereço, telefone e número de passageiros;</li>
+                <li>Combine ida e retorno ao solicitar o serviço;</li>
+                <li>Esteja pronto na recepção 10 minutos antes do horário;</li>
+                <li>Aguarde a confirmação da equipe.</li>
+              </ul>
+              <p>A equipe informará previamente se houver alguma taxa ou condição de consumo aplicável.</p>
+            </div>
+          </details>
+
+          <details class="reservation-item">
+            <summary>Atrasos, cancelamentos e mudanças</summary>
+            <div class="reservation-content">
+              <p>Avise a equipe pelo WhatsApp se precisar cancelar, alterar o horário ou mudar a quantidade de pessoas. Como exemplo, a mesa será mantida por até 15 minutos após o horário reservado; depois disso, poderá ser liberada conforme a lotação.</p>
+            </div>
+          </details>
+
+          <details class="reservation-item">
+            <summary>Preciso pagar sinal ou garantia?</summary>
+            <div class="reservation-content">
+              <p>Reservas comuns podem não exigir pagamento antecipado. Grupos grandes, eventos ou transporte poderão ter condições específicas, informadas antes da confirmação. Confirme o valor e as regras com a equipe antes de pagar.</p>
+            </div>
+          </details>
+        </div>
+
+        <div class="reservation-cta">
+          <p>Quer fazer uma reserva? Fale com nossa equipe.</p>
+          <a class="button button-primary" href="https://api.whatsapp.com/message/VOESUR5AZSDGH1?autoload=1&amp;app_absent=0&amp;utm_source=ig" target="_blank" rel="noopener noreferrer">Solicitar uma reserva</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><p>© <span id="current-year"></span> Farm Restaurante e Pizzaria</p></div></footer>
+</body>
+</html>
