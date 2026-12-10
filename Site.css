@@ -822,3 +822,26 @@ a {
     transition-duration: .01ms !important;
   }
 }
+
+/* Menu centralizado em todas as páginas internas */
+@media (min-width: 761px) {
+  .header-inner { position: relative; }
+  .header-inner > .brand { margin-right: 220px; }
+  .header-inner > .nav { position: static; margin-inline: auto; transform: none; }
+  .header-inner > .nav .nav-cta {
+    position: absolute;
+    right: 0;
+    top: 13px;
+    margin: 0;
+  }
+}
+@media (min-width: 761px) and (max-width: 980px) {
+  .header-inner > .brand { margin-right: 170px; }
+  .header-inner > .nav { gap: 14px; }
+  .header-inner > .nav .nav-cta { padding-inline: 11px; }
+}
+@media (max-width: 760px) {
+  .header-inner > .brand { margin-right: 0; }
+  .header-inner > .nav { margin-inline: 0; }
+  .header-inner > .nav .nav-cta { position: static; }
+}
